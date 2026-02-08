@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Teddy Day 🧸</title>
+
+<style>
+body {
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(to bottom, #f6f1ff, #efe6ff);
+  color: #4b3f72;
+  text-align: center;
+}
+
+.container {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+h1 {
+  color: #7b5cd6;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.name {
+  font-size: 26px;
+  color: #9b6bd3;
+  margin-bottom: 25px;
+}
+
+.message {
+  font-size: 20px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.counter {
+  font-size: 20px;
+  color: #6a5acd;
+  margin: 30px 0;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  font-size: 18px;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  margin: 10px;
+}
+
+.yes {
+  background: #9b7ede;
+  color: white;
+}
+
+.no {
+  background: #ddd;
+  color: #666;
+}
+
+.footer {
+  margin-top: 40px;
+  font-style: italic;
+  font-size: 18px;
+}
+
+/* 🧸 Floating Teddy Animation */
+.teddy {
+  position: absolute;
+  font-size: 40px;
+  animation: floatUp 10s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+  10% { opacity: 0.8; }
+  100% {
+    transform: translateY(-10vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Floating teddies -->
+<div class="teddy" style="left:10%; animation-duration:12s;">🧸</div>
+<div class="teddy" style="left:30%; animation-duration:9s;">🧸</div>
+<div class="teddy" style="left:50%; animation-duration:11s;">🧸</div>
+<div class="teddy" style="left:70%; animation-duration:8s;">🧸</div>
+<div class="teddy" style="left:90%; animation-duration:13s;">🧸</div>
+
+<div class="container">
+
+<h1>Happy Teddy Day 🧸</h1>
+<div class="name">Navadeep 💜</div>
+
+<div class="message">
+Some people give teddies on Teddy Day,<br>
+but you are my comfort, my softness,<br>
+and my safe place every single day.<br><br>
+So today, I’m sending you<br>
+a teddy filled with all my hugs 🤍
+</div>
+
+<div class="counter">
+Together for <b>457 days</b> and counting 🧸
+</div>
+
+<div class="buttons">
+  <button class="yes" onclick="yesClicked()">Take my teddy 🧸</button>
+  <button class="no" onclick="noClicked()">No</button>
+</div>
+
+<div class="footer">
+— With love,<br>Sahithi
+</div>
+
+</div>
+
+<script>
+function yesClicked() {
+  alert("This teddy is officially yours forever 🧸💜");
+}
+
+function noClicked() {
+  alert("No option is not available 🥺🧸");
+}
+</script>
+
+</body>
+</html>
